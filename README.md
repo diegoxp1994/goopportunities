@@ -1,0 +1,2 @@
+# goopportunities
+Primeiro projeto Go
